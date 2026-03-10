@@ -7,10 +7,10 @@ I am currently building skills in bioinformatics, genomic data analysis, and wor
 🧬 My Interests
 
 I enjoy working at the intersection of:
-Genomics & Next Generation Sequencing (NGS)
-Automation of bioinformatics pipelines
-Biological data analysis with Python
-Reproducible computational research
+Genomics & Next Generation Sequencing (NGS),
+Automation of bioinformatics pipelines,
+Biological data analysis with Python,
+Reproducible computational research.
 
 🤝 Let’s Connect
 
