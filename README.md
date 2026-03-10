@@ -1,16 +1,19 @@
-## Hi there 👋
+👋 Hi there, I'm Sudharshini Kannan
 
-<!--
-**sudharshini-kannan/sudharshini-kannan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🧬 Bioinformatics learner | Biotechnology background | Passionate about computational biology
 
-Here are some ideas to get you started:
+I am currently building skills in bioinformatics, genomic data analysis, and workflow automation. My goal is to combine biology, programming, and data science to create reproducible pipelines for analyzing biological data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧬 My Interests
+
+I enjoy working at the intersection of:
+Genomics & Next Generation Sequencing (NGS)
+Automation of bioinformatics pipelines
+Biological data analysis with Python
+Reproducible computational research
+
+🤝 Let’s Connect
+
+I’m always happy to learn, collaborate, and share knowledge in bioinformatics and computational biology.
+
+If you're working on interesting bioinformatics projects or learning like me, feel free to connect!
